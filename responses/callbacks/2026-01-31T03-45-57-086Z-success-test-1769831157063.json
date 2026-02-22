@@ -1,0 +1,11 @@
+{
+  "type": "success",
+  "received_at": "2026-01-31T03:45:57.086Z",
+  "query": {
+    "collection_id": "test-1769831157063",
+    "collection_status": "approved",
+    "external_reference": "TEST-PREF-1769831156984"
+  },
+  "collection_id": "test-1769831157063",
+  "collection_status": "approved"
+}

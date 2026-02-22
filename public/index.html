@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Servicio - Pagar con Mercado Pago</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="index-page">
+    <div class="card">
+      <h2>Servicio Premium</h2>
+      <p>Descripción: Acceso a servicio simple de ejemplo.</p>
+      <div class="price" id="price">ARS 1500</div>
+      <label for="amount">Modificar monto (ARS):</label>
+      <input id="amount" type="number" value="1500" min="1" max="1000000" step="0.01" />
+      <button id="pay">Pagar con Mercado Pago</button>
+      <p class="description">Se abrirá Checkout de Mercado Pago.</p>
+    </div>
+
+    <!-- Modal que muestra el link de checkout y acciones -->
+    <div id="mp-modal" class="mp-modal" role="dialog" aria-hidden="true">
+      <div class="box">
+        <h3>Pago creado</h3>
+        <p>Se creó la preference. Abre el checkout para completar el pago:</p>
+        <div id="mp-link" class="link-field">&nbsp;</div>
+        <div class="actions">
+          <button id="mp-open">Abrir checkout</button>
+          <button id="mp-open-new">Abrir en nueva pestaña</button>
+          <button id="mp-copy">Copiar link</button>
+          <button id="mp-close" class="secondary">Cerrar</button>
+        </div>
+        <details class="section-details"><summary>Ver respuesta completa</summary><pre id="mp-raw"></pre></details>
+      </div>
+    </div>
+
+    <!-- Toast Container para notificaciones -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

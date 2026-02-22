@@ -1,0 +1,10 @@
+{
+  "type": "failure",
+  "received_at": "2026-01-31T03:21:36.165Z",
+  "query": {
+    "collection_id": "fail-1769829696161",
+    "collection_status": "rejected"
+  },
+  "collection_id": "fail-1769829696161",
+  "collection_status": "rejected"
+}

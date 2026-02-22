@@ -1,0 +1,11 @@
+{
+  "type": "failure",
+  "received_at": "2026-01-31T03:45:57.431Z",
+  "query": {
+    "collection_id": "fail-1769831157424",
+    "collection_status": "rejected",
+    "external_reference": "TEST-PREF-1769831157330"
+  },
+  "collection_id": "fail-1769831157424",
+  "collection_status": "rejected"
+}

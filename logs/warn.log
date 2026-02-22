@@ -1,0 +1,75 @@
+{"timestamp":"2026-01-31T02:07:10.337Z","level":"WARN","message":"Removing auto_return due to production token with non-HTTPS URLs","context":{},"pid":27148}
+{"timestamp":"2026-01-31T02:25:40.670Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":14376}
+{"timestamp":"2026-01-31T02:25:40.692Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":14376}
+{"timestamp":"2026-01-31T02:25:40.717Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":14376}
+{"timestamp":"2026-01-31T02:25:40.774Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":14376}
+{"timestamp":"2026-01-31T03:12:32.242Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":9392}
+{"timestamp":"2026-01-31T03:12:32.265Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":9392}
+{"timestamp":"2026-01-31T03:12:32.289Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":9392}
+{"timestamp":"2026-01-31T03:12:32.356Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":9392}
+{"timestamp":"2026-01-31T03:18:14.557Z","level":"WARN","message":"Invalid amount received","context":{"amount":-100,"min":1,"max":1000000},"pid":23724}
+{"timestamp":"2026-01-31T03:18:14.565Z","level":"WARN","message":"Invalid amount received","context":{"amount":1000001,"min":1,"max":1000000},"pid":23724}
+{"timestamp":"2026-01-31T03:18:15.972Z","level":"WARN","message":"Invalid idempotency key format","context":{"idempotencyKey":"short"},"pid":23724}
+{"timestamp":"2026-01-31T03:18:17.740Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":23724}
+{"timestamp":"2026-01-31T03:18:17.768Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":23724}
+{"timestamp":"2026-01-31T03:18:17.807Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":23724}
+{"timestamp":"2026-01-31T03:18:17.876Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":23724}
+{"timestamp":"2026-01-31T03:21:35.154Z","level":"WARN","message":"Invalid amount received","context":{"amount":-100,"min":1,"max":1000000},"pid":33604}
+{"timestamp":"2026-01-31T03:21:35.163Z","level":"WARN","message":"Invalid amount received","context":{"amount":1000001,"min":1,"max":1000000},"pid":33604}
+{"timestamp":"2026-01-31T03:21:36.590Z","level":"WARN","message":"Invalid idempotency key format","context":{"idempotencyKey":"short"},"pid":33604}
+{"timestamp":"2026-01-31T03:21:38.195Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":33604}
+{"timestamp":"2026-01-31T03:21:38.214Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":33604}
+{"timestamp":"2026-01-31T03:21:38.240Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":33604}
+{"timestamp":"2026-01-31T03:21:38.312Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":33604}
+{"timestamp":"2026-01-31T03:23:04.092Z","level":"WARN","message":"Invalid amount received","context":{"amount":-100,"min":1,"max":1000000},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.104Z","level":"WARN","message":"Invalid amount received","context":{"amount":1000001,"min":1,"max":1000000},"pid":26144}
+{"timestamp":"2026-01-31T03:23:05.453Z","level":"WARN","message":"Invalid idempotency key format","context":{"idempotencyKey":"short"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:12.762Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":26144}
+{"timestamp":"2026-01-31T03:23:12.961Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":26144}
+{"timestamp":"2026-01-31T03:23:13.063Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":26144}
+{"timestamp":"2026-01-31T03:23:13.149Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":26144}
+{"timestamp":"2026-01-31T03:24:17.353Z","level":"WARN","message":"Invalid amount received","context":{"amount":-100,"min":1,"max":1000000},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.363Z","level":"WARN","message":"Invalid amount received","context":{"amount":1000001,"min":1,"max":1000000},"pid":18244}
+{"timestamp":"2026-01-31T03:24:19.230Z","level":"WARN","message":"Invalid idempotency key format","context":{"idempotencyKey":"short"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:22.679Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":18244}
+{"timestamp":"2026-01-31T03:24:22.701Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":18244}
+{"timestamp":"2026-01-31T03:24:22.731Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":18244}
+{"timestamp":"2026-01-31T03:24:23.019Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":18244}
+{"timestamp":"2026-01-31T03:37:56.390Z","level":"WARN","message":"Invalid amount received","context":{"amount":-100,"min":1,"max":1000000},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.403Z","level":"WARN","message":"Invalid amount received","context":{"amount":1000001,"min":1,"max":1000000},"pid":34404}
+{"timestamp":"2026-01-31T03:37:57.747Z","level":"WARN","message":"Invalid idempotency key format","context":{"idempotencyKey":"short"},"pid":34404}
+{"timestamp":"2026-01-31T03:38:01.805Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":34404}
+{"timestamp":"2026-01-31T03:38:01.842Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":34404}
+{"timestamp":"2026-01-31T03:38:01.896Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":34404}
+{"timestamp":"2026-01-31T03:38:01.986Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":34404}
+{"timestamp":"2026-01-31T03:43:01.430Z","level":"WARN","message":"Invalid amount received","context":{"amount":-100,"min":1,"max":1000000},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.450Z","level":"WARN","message":"Invalid amount received","context":{"amount":1000001,"min":1,"max":1000000},"pid":35564}
+{"timestamp":"2026-01-31T03:43:02.265Z","level":"WARN","message":"Invalid idempotency key format","context":{"idempotencyKey":"short"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:08.705Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":35564}
+{"timestamp":"2026-01-31T03:43:08.769Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":35564}
+{"timestamp":"2026-01-31T03:43:08.894Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":35564}
+{"timestamp":"2026-01-31T03:43:08.987Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":35564}
+{"timestamp":"2026-01-31T03:45:56.777Z","level":"WARN","message":"Invalid amount received","context":{"amount":-100,"min":1,"max":1000000},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.788Z","level":"WARN","message":"Invalid amount received","context":{"amount":1000001,"min":1,"max":1000000},"pid":39160}
+{"timestamp":"2026-01-31T03:45:57.986Z","level":"WARN","message":"Invalid idempotency key format","context":{"idempotencyKey":"short"},"pid":39160}
+{"timestamp":"2026-01-31T03:46:01.948Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":39160}
+{"timestamp":"2026-01-31T03:46:01.986Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":39160}
+{"timestamp":"2026-01-31T03:46:02.026Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":39160}
+{"timestamp":"2026-01-31T03:46:02.099Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":39160}
+{"timestamp":"2026-01-31T03:49:23.662Z","level":"WARN","message":"Invalid amount received","context":{"amount":-100,"min":1,"max":1000000},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.673Z","level":"WARN","message":"Invalid amount received","context":{"amount":1000001,"min":1,"max":1000000},"pid":30884}
+{"timestamp":"2026-01-31T03:49:25.063Z","level":"WARN","message":"Invalid idempotency key format","context":{"idempotencyKey":"short"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:41.767Z","level":"WARN","message":"Invalid amount received","context":{"amount":-100,"min":1,"max":1000000},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.794Z","level":"WARN","message":"Invalid amount received","context":{"amount":1000001,"min":1,"max":1000000},"pid":21032}
+{"timestamp":"2026-01-31T03:49:42.557Z","level":"WARN","message":"Invalid idempotency key format","context":{"idempotencyKey":"short"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:50.191Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":21032}
+{"timestamp":"2026-01-31T03:49:50.222Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":21032}
+{"timestamp":"2026-01-31T03:49:50.273Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":21032}
+{"timestamp":"2026-01-31T03:49:50.359Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":21032}
+{"timestamp":"2026-02-01T10:54:41.650Z","level":"WARN","message":"Invalid amount received","context":{"amount":-100,"min":1,"max":1000000},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.664Z","level":"WARN","message":"Invalid amount received","context":{"amount":1000001,"min":1,"max":1000000},"pid":32592}
+{"timestamp":"2026-02-01T10:54:42.936Z","level":"WARN","message":"Invalid idempotency key format","context":{"idempotencyKey":"short"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:51.613Z","level":"WARN","message":"Attempt 1 failed: Timeout. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":32592}
+{"timestamp":"2026-02-01T10:54:51.639Z","level":"WARN","message":"Attempt 1 failed: Always fails. Retrying in 10ms","context":{"errorType":"SERVER_ERROR","nextDelay":10},"pid":32592}
+{"timestamp":"2026-02-01T10:54:51.692Z","level":"WARN","message":"Attempt 1 failed: Retry me. Retrying in 50ms","context":{"errorType":"SERVER_ERROR","nextDelay":50},"pid":32592}
+{"timestamp":"2026-02-01T10:54:51.774Z","level":"WARN","message":"Test warning message","context":{"context":"value"},"pid":32592}

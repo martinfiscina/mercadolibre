@@ -1,0 +1,14 @@
+{
+  "init_point": "https://www.mercadopago.com/checkout/test",
+  "sandbox_init_point": "https://sandbox.mercadopago.com/checkout/test",
+  "preferred_init_point": "https://sandbox.mercadopago.com/checkout/test",
+  "id": "TEST-PREF-1769943281802",
+  "idempotencyKey": "816925f764e284c07aa9f163f872566e4aa0d9162aae05253d1866dd926e7e53",
+  "amount": 1500,
+  "timestamp": "2026-02-01T10:54:41.802Z",
+  "raw": {
+    "id": "TEST-PREF-1769943281802",
+    "init_point": "https://www.mercadopago.com/checkout/test",
+    "sandbox_init_point": "https://sandbox.mercadopago.com/checkout/test"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "pending",
+  "received_at": "2026-01-31T03:24:18.200Z",
+  "query": {
+    "collection_id": "pending-1769829858169",
+    "collection_status": "pending",
+    "external_reference": "TEST-PREF-1769829858056"
+  },
+  "collection_id": "pending-1769829858169",
+  "collection_status": "pending"
+}

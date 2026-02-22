@@ -1,0 +1,19 @@
+{
+  "received_at": "2026-01-31T03:18:15.779Z",
+  "headers": {
+    "host": "127.0.0.1:53209",
+    "accept-encoding": "gzip, deflate",
+    "content-type": "application/json",
+    "content-length": "38",
+    "connection": "close"
+  },
+  "query": {},
+  "body": {
+    "type": "payment",
+    "data": {
+      "id": "123"
+    }
+  },
+  "fetchError": "Must provide your access_token to proceed",
+  "fetched": null
+}

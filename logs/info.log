@@ -1,0 +1,333 @@
+{"timestamp":"2026-01-31T02:05:59.195Z","level":"INFO","message":"Server started at http://localhost:3000","context":{},"pid":27148}
+{"timestamp":"2026-01-31T02:07:11.124Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"3166394930-081e74df-1fa5-4381-874c-0776cd154b1c"},"pid":27148}
+{"timestamp":"2026-01-31T02:07:11.125Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"3166394930-081e74df-1fa5-4381-874c-0776cd154b1c","amount":1500},"pid":27148}
+{"timestamp":"2026-01-31T02:17:10.496Z","level":"INFO","message":"Server shutting down, closing database...","context":{},"pid":27148}
+{"timestamp":"2026-01-31T02:20:49.059Z","level":"INFO","message":"Server started at http://localhost:3000","context":{},"pid":9580}
+{"timestamp":"2026-01-31T02:20:49.062Z","level":"INFO","message":"Environment: development","context":{},"pid":9580}
+{"timestamp":"2026-01-31T02:20:49.063Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":9580}
+{"timestamp":"2026-01-31T02:21:55.732Z","level":"INFO","message":"Server shutting down, closing database...","context":{},"pid":9580}
+{"timestamp":"2026-01-31T02:25:40.143Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":14376}
+{"timestamp":"2026-01-31T02:25:40.145Z","level":"INFO","message":"Environment: test","context":{},"pid":14376}
+{"timestamp":"2026-01-31T02:25:40.145Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":14376}
+{"timestamp":"2026-01-31T02:25:40.691Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":14376}
+{"timestamp":"2026-01-31T02:25:40.769Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":14376}
+{"timestamp":"2026-01-31T02:25:40.774Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":14376}
+{"timestamp":"2026-01-31T03:12:31.555Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":9392}
+{"timestamp":"2026-01-31T03:12:31.557Z","level":"INFO","message":"Environment: test","context":{},"pid":9392}
+{"timestamp":"2026-01-31T03:12:31.557Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":9392}
+{"timestamp":"2026-01-31T03:12:32.263Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":9392}
+{"timestamp":"2026-01-31T03:12:32.342Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":9392}
+{"timestamp":"2026-01-31T03:12:32.354Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":9392}
+{"timestamp":"2026-01-31T03:18:13.944Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":23724}
+{"timestamp":"2026-01-31T03:18:13.946Z","level":"INFO","message":"Environment: test","context":{},"pid":23724}
+{"timestamp":"2026-01-31T03:18:13.946Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":23724}
+{"timestamp":"2026-01-31T03:18:17.761Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":23724}
+{"timestamp":"2026-01-31T03:18:17.868Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":23724}
+{"timestamp":"2026-01-31T03:18:17.875Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":23724}
+{"timestamp":"2026-01-31T03:21:34.506Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":33604}
+{"timestamp":"2026-01-31T03:21:34.508Z","level":"INFO","message":"Environment: test","context":{},"pid":33604}
+{"timestamp":"2026-01-31T03:21:34.509Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":33604}
+{"timestamp":"2026-01-31T03:21:38.212Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":33604}
+{"timestamp":"2026-01-31T03:21:38.306Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":33604}
+{"timestamp":"2026-01-31T03:21:38.311Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":33604}
+{"timestamp":"2026-01-31T03:23:04.015Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.016Z","level":"INFO","message":"Environment: test","context":{},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.016Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.075Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829784056"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.076Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829784056","amount":1500},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.132Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829784113"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.132Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829784113","amount":1500},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.166Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829784148"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.166Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829784148","amount":2000},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.197Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829784181"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.198Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829784181","amount":2000},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.258Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829784236"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.259Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829784236","amount":1500},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.331Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829784301"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.332Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829784301","amount":1500},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.438Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829784409"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.442Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829784409","amount":1000},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.728Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829784675"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:04.729Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829784675","amount":3000},"pid":26144}
+{"timestamp":"2026-01-31T03:23:05.511Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829785479"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:05.512Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829785479","amount":1500},"pid":26144}
+{"timestamp":"2026-01-31T03:23:05.796Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829785763"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:05.796Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829785763","amount":1000},"pid":26144}
+{"timestamp":"2026-01-31T03:23:05.844Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829785810"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:05.846Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829785810","amount":1100},"pid":26144}
+{"timestamp":"2026-01-31T03:23:06.370Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829785880"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:06.376Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829785880","amount":1200},"pid":26144}
+{"timestamp":"2026-01-31T03:23:06.546Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829786393"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:06.546Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829786393","amount":1300},"pid":26144}
+{"timestamp":"2026-01-31T03:23:06.662Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829786595"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:06.662Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829786595","amount":1400},"pid":26144}
+{"timestamp":"2026-01-31T03:23:06.844Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829786796"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:06.844Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829786796","amount":1500},"pid":26144}
+{"timestamp":"2026-01-31T03:23:06.939Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829786884"},"pid":26144}
+{"timestamp":"2026-01-31T03:23:06.944Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829786884","amount":2500},"pid":26144}
+{"timestamp":"2026-01-31T03:23:12.812Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":26144}
+{"timestamp":"2026-01-31T03:23:13.127Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":26144}
+{"timestamp":"2026-01-31T03:23:13.146Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":26144}
+{"timestamp":"2026-01-31T03:24:17.276Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.277Z","level":"INFO","message":"Environment: test","context":{},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.278Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.334Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829857315"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.335Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829857315","amount":1500},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.392Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829857374"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.392Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829857374","amount":1500},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.425Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829857404"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.426Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829857404","amount":2000},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.456Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829857404"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.457Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829857404","amount":2000},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.516Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829857493"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.519Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829857493","amount":1500},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.682Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829857595"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.682Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829857595","amount":1500},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.916Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829857853"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:17.918Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829857853","amount":1000},"pid":18244}
+{"timestamp":"2026-01-31T03:24:18.101Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829858056"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:18.101Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829858056","amount":3000},"pid":18244}
+{"timestamp":"2026-01-31T03:24:19.672Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829859270"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:19.673Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829859270","amount":1500},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.707Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829860607"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.708Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829860607","amount":1000},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.777Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829860731"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.778Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829860731","amount":1100},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.822Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829860786"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.829Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829860786","amount":1200},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.869Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829860836"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.870Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829860836","amount":1300},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.921Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829860878"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.922Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829860878","amount":1400},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.980Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829860954"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:20.982Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829860954","amount":1500},"pid":18244}
+{"timestamp":"2026-01-31T03:24:21.131Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769829861081"},"pid":18244}
+{"timestamp":"2026-01-31T03:24:21.132Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769829861081","amount":2500},"pid":18244}
+{"timestamp":"2026-01-31T03:24:22.698Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":18244}
+{"timestamp":"2026-01-31T03:24:22.803Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":18244}
+{"timestamp":"2026-01-31T03:24:22.993Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":18244}
+{"timestamp":"2026-01-31T03:37:56.299Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.301Z","level":"INFO","message":"Environment: test","context":{},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.302Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.369Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830676351"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.370Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830676351","amount":1500},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.432Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830676414"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.433Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830676414","amount":1500},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.464Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830676445"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.465Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830676445","amount":2000},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.493Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830676445"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.493Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830676445","amount":2000},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.550Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830676529"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.550Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830676529","amount":1500},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.677Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830676608"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.696Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830676608","amount":1500},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.886Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830676831"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:56.887Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830676831","amount":1000},"pid":34404}
+{"timestamp":"2026-01-31T03:37:57.014Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830676976"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:57.015Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830676976","amount":3000},"pid":34404}
+{"timestamp":"2026-01-31T03:37:57.827Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830677772"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:57.828Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830677772","amount":1500},"pid":34404}
+{"timestamp":"2026-01-31T03:37:58.031Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830677993"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:58.032Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830677993","amount":1000},"pid":34404}
+{"timestamp":"2026-01-31T03:37:58.080Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830678037"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:58.083Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830678037","amount":1100},"pid":34404}
+{"timestamp":"2026-01-31T03:37:58.119Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830678090"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:58.121Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830678090","amount":1200},"pid":34404}
+{"timestamp":"2026-01-31T03:37:58.332Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830678174"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:58.345Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830678174","amount":1300},"pid":34404}
+{"timestamp":"2026-01-31T03:37:58.553Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830678462"},"pid":34404}
+{"timestamp":"2026-01-31T03:37:58.553Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830678462","amount":1400},"pid":34404}
+{"timestamp":"2026-01-31T03:38:00.283Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830680153"},"pid":34404}
+{"timestamp":"2026-01-31T03:38:00.289Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830680153","amount":1500},"pid":34404}
+{"timestamp":"2026-01-31T03:38:00.593Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830680475"},"pid":34404}
+{"timestamp":"2026-01-31T03:38:00.594Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830680475","amount":2500},"pid":34404}
+{"timestamp":"2026-01-31T03:38:01.836Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":34404}
+{"timestamp":"2026-01-31T03:38:01.957Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":34404}
+{"timestamp":"2026-01-31T03:38:01.982Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":34404}
+{"timestamp":"2026-01-31T03:43:01.333Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.335Z","level":"INFO","message":"Environment: test","context":{},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.335Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.405Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830981386"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.405Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830981386","amount":1500},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.493Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830981467"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.494Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830981467","amount":1500},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.530Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830981514"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.531Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830981514","amount":2000},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.568Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830981514"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.568Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830981514","amount":2000},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.631Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830981602"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.632Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830981602","amount":1500},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.754Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830981702"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:01.755Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830981702","amount":1500},"pid":35564}
+{"timestamp":"2026-01-31T03:43:02.056Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830982021"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:02.057Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830982021","amount":1000},"pid":35564}
+{"timestamp":"2026-01-31T03:43:02.156Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830982119"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:02.156Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830982119","amount":3000},"pid":35564}
+{"timestamp":"2026-01-31T03:43:02.358Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830982315"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:02.358Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830982315","amount":1500},"pid":35564}
+{"timestamp":"2026-01-31T03:43:02.838Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830982652"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:02.839Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830982652","amount":1000},"pid":35564}
+{"timestamp":"2026-01-31T03:43:03.016Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830982960"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:03.017Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830982960","amount":1100},"pid":35564}
+{"timestamp":"2026-01-31T03:43:03.092Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830983045"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:03.101Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830983045","amount":1200},"pid":35564}
+{"timestamp":"2026-01-31T03:43:04.292Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830983158"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:04.293Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830983158","amount":1300},"pid":35564}
+{"timestamp":"2026-01-31T03:43:05.347Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830985218"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:05.348Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830985218","amount":1400},"pid":35564}
+{"timestamp":"2026-01-31T03:43:06.568Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830986439"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:06.568Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830986439","amount":1500},"pid":35564}
+{"timestamp":"2026-01-31T03:43:06.799Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769830986699"},"pid":35564}
+{"timestamp":"2026-01-31T03:43:06.800Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769830986699","amount":2500},"pid":35564}
+{"timestamp":"2026-01-31T03:43:08.752Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":35564}
+{"timestamp":"2026-01-31T03:43:08.966Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":35564}
+{"timestamp":"2026-01-31T03:43:08.985Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":35564}
+{"timestamp":"2026-01-31T03:45:56.682Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.683Z","level":"INFO","message":"Environment: test","context":{},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.683Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.752Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831156727"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.753Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831156727","amount":1500},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.818Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831156798"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.819Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831156798","amount":1500},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.853Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831156834"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.854Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831156834","amount":2000},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.885Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831156834"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.885Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831156834","amount":2000},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.937Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831156916"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:56.938Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831156916","amount":1500},"pid":39160}
+{"timestamp":"2026-01-31T03:45:57.035Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831156984"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:57.036Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831156984","amount":1500},"pid":39160}
+{"timestamp":"2026-01-31T03:45:57.380Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831157330"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:57.381Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831157330","amount":1000},"pid":39160}
+{"timestamp":"2026-01-31T03:45:57.595Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831157492"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:57.595Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831157492","amount":3000},"pid":39160}
+{"timestamp":"2026-01-31T03:45:58.234Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831158014"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:58.235Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831158014","amount":1500},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.219Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831158786"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.220Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831158786","amount":1000},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.402Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831159358"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.403Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831159358","amount":1100},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.458Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831159407"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.459Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831159407","amount":1200},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.590Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831159540"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.591Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831159540","amount":1300},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.642Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831159608"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.643Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831159608","amount":1400},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.793Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831159682"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.793Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831159682","amount":1500},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.892Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831159823"},"pid":39160}
+{"timestamp":"2026-01-31T03:45:59.893Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831159823","amount":2500},"pid":39160}
+{"timestamp":"2026-01-31T03:46:01.970Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":39160}
+{"timestamp":"2026-01-31T03:46:02.079Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":39160}
+{"timestamp":"2026-01-31T03:46:02.096Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":39160}
+{"timestamp":"2026-01-31T03:49:23.590Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.592Z","level":"INFO","message":"Environment: test","context":{},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.592Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.644Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831363624"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.644Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831363624","amount":1500},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.703Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831363685"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.704Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831363685","amount":1500},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.738Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831363717"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.739Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831363717","amount":2000},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.771Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831363717"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.772Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831363717","amount":2000},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.838Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831363815"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:23.839Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831363815","amount":1500},"pid":30884}
+{"timestamp":"2026-01-31T03:49:24.025Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831363908"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:24.026Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831363908","amount":1500},"pid":30884}
+{"timestamp":"2026-01-31T03:49:24.262Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831364218"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:24.263Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831364218","amount":1000},"pid":30884}
+{"timestamp":"2026-01-31T03:49:24.453Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831364420"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:24.454Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831364420","amount":3000},"pid":30884}
+{"timestamp":"2026-01-31T03:49:25.326Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831365177"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:25.332Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831365177","amount":1500},"pid":30884}
+{"timestamp":"2026-01-31T03:49:26.630Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831366346"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:26.630Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831366346","amount":1000},"pid":30884}
+{"timestamp":"2026-01-31T03:49:27.288Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831367237"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:27.288Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831367237","amount":1100},"pid":30884}
+{"timestamp":"2026-01-31T03:49:27.441Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831367334"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:27.442Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831367334","amount":1200},"pid":30884}
+{"timestamp":"2026-01-31T03:49:27.619Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831367490"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:27.621Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831367490","amount":1300},"pid":30884}
+{"timestamp":"2026-01-31T03:49:27.904Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831367829"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:27.904Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831367829","amount":1400},"pid":30884}
+{"timestamp":"2026-01-31T03:49:28.162Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831368091"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:28.163Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831368091","amount":1500},"pid":30884}
+{"timestamp":"2026-01-31T03:49:28.459Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831368316"},"pid":30884}
+{"timestamp":"2026-01-31T03:49:28.460Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831368316","amount":2500},"pid":30884}
+{"timestamp":"2026-01-31T03:49:41.638Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.641Z","level":"INFO","message":"Environment: test","context":{},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.641Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.729Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831381701"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.730Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831381701","amount":1500},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.846Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831381821"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.847Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831381821","amount":1500},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.885Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831381861"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.886Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831381861","amount":2000},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.919Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831381861"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.920Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831381861","amount":2000},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.975Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831381946"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:41.976Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831381946","amount":1500},"pid":21032}
+{"timestamp":"2026-01-31T03:49:42.055Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831382009"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:42.055Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831382009","amount":1500},"pid":21032}
+{"timestamp":"2026-01-31T03:49:42.153Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831382111"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:42.154Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831382111","amount":1000},"pid":21032}
+{"timestamp":"2026-01-31T03:49:42.286Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831382224"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:42.286Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831382224","amount":3000},"pid":21032}
+{"timestamp":"2026-01-31T03:49:42.675Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831382582"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:42.676Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831382582","amount":1500},"pid":21032}
+{"timestamp":"2026-01-31T03:49:43.982Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831383314"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:43.983Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831383314","amount":1000},"pid":21032}
+{"timestamp":"2026-01-31T03:49:45.106Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831384795"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:45.107Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831384795","amount":1100},"pid":21032}
+{"timestamp":"2026-01-31T03:49:45.385Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831385150"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:45.445Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831385150","amount":1200},"pid":21032}
+{"timestamp":"2026-01-31T03:49:45.552Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831385468"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:45.567Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831385468","amount":1300},"pid":21032}
+{"timestamp":"2026-01-31T03:49:45.729Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831385594"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:45.729Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831385594","amount":1400},"pid":21032}
+{"timestamp":"2026-01-31T03:49:45.952Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831385915"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:45.952Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831385915","amount":1500},"pid":21032}
+{"timestamp":"2026-01-31T03:49:46.006Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769831385977"},"pid":21032}
+{"timestamp":"2026-01-31T03:49:46.007Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769831385977","amount":2500},"pid":21032}
+{"timestamp":"2026-01-31T03:49:50.213Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":21032}
+{"timestamp":"2026-01-31T03:49:50.338Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":21032}
+{"timestamp":"2026-01-31T03:49:50.356Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":21032}
+{"timestamp":"2026-02-01T10:54:41.570Z","level":"INFO","message":"Server started at http://localhost:3001","context":{},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.572Z","level":"INFO","message":"Environment: test","context":{},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.572Z","level":"INFO","message":"Node version: v22.20.0","context":{},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.630Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943281610"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.630Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943281610","amount":1500},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.695Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943281675"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.695Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943281675","amount":1500},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.728Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943281709"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.730Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943281709","amount":2000},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.759Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943281709"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.760Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943281709","amount":2000},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.833Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943281802"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.833Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943281802","amount":1500},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.995Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943281877"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:41.996Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943281877","amount":1500},"pid":32592}
+{"timestamp":"2026-02-01T10:54:42.346Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943282272"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:42.346Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943282272","amount":1000},"pid":32592}
+{"timestamp":"2026-02-01T10:54:42.574Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943282535"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:42.574Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943282535","amount":3000},"pid":32592}
+{"timestamp":"2026-02-01T10:54:43.136Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943283062"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:43.137Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943283062","amount":1500},"pid":32592}
+{"timestamp":"2026-02-01T10:54:44.550Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943283385"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:44.551Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943283385","amount":1000},"pid":32592}
+{"timestamp":"2026-02-01T10:54:45.754Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943285637"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:45.756Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943285637","amount":1100},"pid":32592}
+{"timestamp":"2026-02-01T10:54:46.199Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943286102"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:46.199Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943286102","amount":1200},"pid":32592}
+{"timestamp":"2026-02-01T10:54:46.337Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943286284"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:46.338Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943286284","amount":1300},"pid":32592}
+{"timestamp":"2026-02-01T10:54:46.789Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943286522"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:46.790Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943286522","amount":1400},"pid":32592}
+{"timestamp":"2026-02-01T10:54:47.413Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943287347"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:47.414Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943287347","amount":1500},"pid":32592}
+{"timestamp":"2026-02-01T10:54:47.801Z","level":"INFO","message":"Preference saved to database","context":{"preference_id":"TEST-PREF-1769943287610"},"pid":32592}
+{"timestamp":"2026-02-01T10:54:47.802Z","level":"INFO","message":"Preference created successfully","context":{"preference_id":"TEST-PREF-1769943287610","amount":2500},"pid":32592}
+{"timestamp":"2026-02-01T10:54:51.634Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":32592}
+{"timestamp":"2026-02-01T10:54:51.758Z","level":"INFO","message":"Success on attempt 2","context":{},"pid":32592}
+{"timestamp":"2026-02-01T10:54:51.772Z","level":"INFO","message":"Test info message","context":{"context":"value"},"pid":32592}

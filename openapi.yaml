@@ -1,0 +1,522 @@
+openapi: 3.0.0
+info:
+  title: Mercado Pago Payment API
+  description: |
+    API simple para procesar pagos con Mercado Pago.
+
+    ## Características de Seguridad
+    - Rate limiting: 30 requests por IP cada 15 minutos
+    - Validación de firma HMAC-SHA256 para webhooks
+    - Encriptación de datos sensibles
+    - HTTPS obligatorio en producción
+    - Validación de montos entre 1 ARS y 1,000,000 ARS
+
+    ## Flujo de Pago
+    1. Cliente abre la página principal
+    2. Ingresa monto en ARS (1 - 1,000,000)
+    3. Hace clic en "Pagar con Mercado Pago"
+    4. Se crea preference en Mercado Pago API
+    5. Se redirige a checkout de Mercado Pago
+    6. Después del pago, Mercado Pago envía webhook
+    7. Webhook registra el estado del pago
+  version: "1.0.0"
+  contact:
+    name: API Support
+  license:
+    name: MIT
+
+servers:
+  - url: http://localhost:3000
+    description: Desarrollo local
+  - url: https://api.example.com
+    description: Producción
+
+tags:
+  - name: UI
+    description: Rutas para la interfaz del usuario
+  - name: Payment
+    description: Endpoints para crear preferences de pago
+  - name: Webhooks
+    description: Callbacks de Mercado Pago
+  - name: Health
+    description: Monitoreo de salud de la aplicación
+
+paths:
+  /:
+    get:
+      tags:
+        - UI
+      summary: Obtener página principal
+      description: Devuelve la página HTML principal con formulario de pago
+      operationId: getHomePage
+      responses:
+        "200":
+          description: Página principal exitosa
+          content:
+            text/html:
+              schema:
+                type: string
+        "500":
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+
+  /health:
+    get:
+      tags:
+        - Health
+      summary: Verificar salud de la aplicación
+      description: Endpoint para health checks y monitoreo
+      operationId: getHealth
+      responses:
+        "200":
+          description: Servidor activo y listo
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: "ok"
+                  timestamp:
+                    type: string
+                    format: date-time
+                  version:
+                    type: string
+                    example: "1.0.0"
+                  uptime:
+                    type: number
+                    description: Segundos que lleva activo el servidor
+        "503":
+          description: Servidor no disponible
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+
+  /create_preference:
+    post:
+      tags:
+        - Payment
+      summary: Crear preference de pago
+      description: |
+        Crea una nueva preference en Mercado Pago para iniciar el proceso de pago.
+
+        **Rate Limiting**: 30 requests por IP cada 15 minutos
+
+        **Validaciones**:
+        - Monto entre 1 y 1,000,000 ARS
+        - Monto debe ser número válido
+        - Email debe ser válido
+
+        **Seguridad**:
+        - Usa idempotencyKey para evitar pagos duplicados
+        - Valida que el token MP sea válido
+        - Encripta datos sensibles en logs
+      operationId: createPreference
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreatePreferenceRequest"
+            examples:
+              simple:
+                summary: Ejemplo simple
+                value:
+                  amount: 100.50
+                  email: "customer@example.com"
+                  idempotencyKey: "unique-key-12345"
+              maxAmount:
+                summary: Monto máximo
+                value:
+                  amount: 1000000
+                  email: "vip@example.com"
+                  idempotencyKey: "unique-key-67890"
+      responses:
+        "200":
+          description: Preference creada exitosamente
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CreatePreferenceResponse"
+              examples:
+                success:
+                  value:
+                    id: "123456789-abcdef"
+                    init_point: "https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=123456789-abcdef"
+                    sandbox_init_point: "https://sandbox.mercadopago.com.ar/checkout/v1/redirect?pref_id=123456789-abcdef"
+                    idempotencyKey: "unique-key-12345"
+                    created_at: "2024-01-15T10:30:00Z"
+        "400":
+          description: Solicitud inválida (monto fuera de rango, formato incorrecto, etc.)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ValidationError"
+              examples:
+                amountTooLow:
+                  value:
+                    error: "El monto debe ser mínimo 1 ARS"
+                    details:
+                      field: "amount"
+                      received: 0.5
+                      minimum: 1
+                amountTooHigh:
+                  value:
+                    error: "El monto excede el máximo de 1,000,000 ARS"
+                    details:
+                      field: "amount"
+                      received: 1000001
+                      maximum: 1000000
+                invalidEmail:
+                  value:
+                    error: "Email inválido"
+                    details:
+                      field: "email"
+                      received: "not-an-email"
+        "401":
+          description: No autorizado - Token de Mercado Pago inválido
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "429":
+          description: Demasiadas solicitudes - Rate limit excedido
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/RateLimitError"
+              example:
+                error: "Demasiadas solicitudes de preferences, por favor intenta más tarde"
+                retryAfter: 300
+        "500":
+          description: Error interno del servidor
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "503":
+          description: Error en API de Mercado Pago o sin conexión
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+
+  /webhook/mercadopago:
+    post:
+      tags:
+        - Webhooks
+      summary: Webhook de Mercado Pago
+      description: |
+        Recibe notificaciones de Mercado Pago sobre cambios de estado de pagos.
+
+        **Seguridad**:
+        - Valida firma HMAC-SHA256 del header X-Signature
+        - Verifica timestamp para prevenir ataques de replay
+        - Registra todos los webhooks recibidos
+        - Recuperable si hay error temporal
+
+        **Tipos de notificación**:
+        - `payment.created` - Pago creado
+        - `payment.updated` - Estado del pago cambió
+        - `payment.processor_response` - Respuesta del procesador
+      operationId: webhookMercadoPago
+      parameters:
+        - name: X-Signature
+          in: header
+          required: true
+          description: Firma HMAC-SHA256 de validación
+          schema:
+            type: string
+            example: "ts=1516562740,v1=xyz123abc"
+        - name: X-Request-Id
+          in: header
+          required: false
+          description: ID único de la solicitud
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/MercadoPagoWebhook"
+            examples:
+              paymentUpdated:
+                summary: Pago actualizado
+                value:
+                  id: "1234567890"
+                  live_mode: true
+                  type: "payment"
+                  date_created: "2024-01-15T10:30:00Z"
+                  user_id: "987654321"
+                  resource:
+                    id: "123456789"
+                  topic: "payment"
+      responses:
+        "200":
+          description: Webhook procesado exitosamente
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: "received"
+                  message:
+                    type: string
+                    example: "Webhook recibido y procesado"
+        "400":
+          description: Webhook inválido (firma no válida, formato incorrecto)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "401":
+          description: No autorizado - Firma de validación inválida
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "500":
+          description: Error procesando webhook
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+
+  /webhook/payments:
+    post:
+      tags:
+        - Webhooks
+      summary: Webhook alternativo para pagos
+      description: Endpoint alternativo para recibir notificaciones de pagos
+      operationId: webhookPayments
+      parameters:
+        - name: id
+          in: query
+          required: true
+          description: ID del pago
+          schema:
+            type: string
+        - name: type
+          in: query
+          required: true
+          description: Tipo de notificación
+          schema:
+            type: string
+            enum: [payment, plan, subscription, invoice]
+      responses:
+        "200":
+          description: Notificación procesada
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: "received"
+        "400":
+          description: Parámetros requeridos faltantes
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+
+  /pending:
+    get:
+      tags:
+        - UI
+      summary: Página de estado pendiente
+      description: Página mostrada cuando el pago está en estado pendiente
+      operationId: getPendingPage
+      responses:
+        "200":
+          description: Página de estado pendiente
+          content:
+            text/html:
+              schema:
+                type: string
+
+  /success:
+    get:
+      tags:
+        - UI
+      summary: Página de pago exitoso
+      description: Página mostrada cuando el pago se completó exitosamente
+      responses:
+        "200":
+          description: Página de éxito
+          content:
+            text/html:
+              schema:
+                type: string
+
+  /failure:
+    get:
+      tags:
+        - UI
+      summary: Página de pago fallido
+      description: Página mostrada cuando el pago falló
+      responses:
+        "200":
+          description: Página de fracaso
+          content:
+            text/html:
+              schema:
+                type: string
+
+components:
+  schemas:
+    CreatePreferenceRequest:
+      type: object
+      required:
+        - amount
+        - email
+        - idempotencyKey
+      properties:
+        amount:
+          type: number
+          format: float
+          description: Monto del pago en ARS
+          minimum: 1
+          maximum: 1000000
+          example: 100.50
+        email:
+          type: string
+          format: email
+          description: Email del cliente
+          example: "customer@example.com"
+        idempotencyKey:
+          type: string
+          description: Clave única para garantizar idempotencia
+          example: "unique-key-12345"
+          minLength: 5
+          maxLength: 255
+
+    CreatePreferenceResponse:
+      type: object
+      properties:
+        id:
+          type: string
+          description: ID de la preference creada
+          example: "123456789-abcdef"
+        init_point:
+          type: string
+          format: uri
+          description: URL para iniciar el checkout de Mercado Pago
+          example: "https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=123456789-abcdef"
+        sandbox_init_point:
+          type: string
+          format: uri
+          description: URL sandbox para testing
+          example: "https://sandbox.mercadopago.com.ar/checkout/v1/redirect?pref_id=123456789-abcdef"
+        idempotencyKey:
+          type: string
+          example: "unique-key-12345"
+        created_at:
+          type: string
+          format: date-time
+          example: "2024-01-15T10:30:00Z"
+
+    ValidationError:
+      type: object
+      properties:
+        error:
+          type: string
+          example: "Validación fallida"
+        details:
+          type: object
+          properties:
+            field:
+              type: string
+              example: "amount"
+            received:
+              example: 0.5
+            expected:
+              type: string
+              example: "número entre 1 y 1000000"
+
+    RateLimitError:
+      type: object
+      properties:
+        error:
+          type: string
+          example: "Demasiadas solicitudes"
+        retryAfter:
+          type: number
+          description: Segundos para reintentar
+          example: 300
+        limit:
+          type: number
+          example: 30
+        window:
+          type: string
+          example: "15m"
+
+    Error:
+      type: object
+      properties:
+        error:
+          type: string
+          description: Descripción del error
+          example: "Error interno del servidor"
+        status:
+          type: number
+          example: 500
+        timestamp:
+          type: string
+          format: date-time
+        requestId:
+          type: string
+          description: ID único para tracking
+          example: "req-abc123"
+
+    MercadoPagoWebhook:
+      type: object
+      properties:
+        id:
+          type: string
+          description: ID de la notificación
+        live_mode:
+          type: boolean
+          description: true = producción, false = sandbox
+        type:
+          type: string
+          example: "payment"
+        date_created:
+          type: string
+          format: date-time
+        user_id:
+          type: string
+        resource:
+          type: object
+          properties:
+            id:
+              type: string
+              description: ID del pago
+        topic:
+          type: string
+          enum: [payment, plan, subscription, invoice, charge]
+
+  securitySchemes:
+    ApiKeyAuth:
+      type: apiKey
+      in: header
+      name: X-API-Key
+      description: Token de autenticación (si se requiere)
+    WebhookSignature:
+      type: apiKey
+      in: header
+      name: X-Signature
+      description: Firma HMAC-SHA256 para validación de webhooks
+
+security:
+  - ApiKeyAuth: []
+  - WebhookSignature: []

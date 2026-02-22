@@ -1,0 +1,158 @@
+{
+  "init_point": "https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=3166394930-01def4d6-160d-4da0-b076-76c33edc73d4",
+  "sandbox_init_point": "https://sandbox.mercadopago.com.ar/checkout/v1/redirect?pref_id=3166394930-01def4d6-160d-4da0-b076-76c33edc73d4",
+  "preferred_init_point": "https://sandbox.mercadopago.com.ar/checkout/v1/redirect?pref_id=3166394930-01def4d6-160d-4da0-b076-76c33edc73d4",
+  "id": "3166394930-01def4d6-160d-4da0-b076-76c33edc73d4",
+  "raw": {
+    "additional_info": "",
+    "auto_return": "",
+    "back_urls": {
+      "failure": "",
+      "pending": "",
+      "success": ""
+    },
+    "binary_mode": false,
+    "client_id": "4318420203708257",
+    "collector_id": 3166394930,
+    "coupon_code": null,
+    "coupon_labels": null,
+    "date_created": "2026-01-30T19:47:31.280-04:00",
+    "date_of_expiration": null,
+    "expiration_date_from": null,
+    "expiration_date_to": null,
+    "expires": false,
+    "external_reference": "",
+    "id": "3166394930-01def4d6-160d-4da0-b076-76c33edc73d4",
+    "init_point": "https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=3166394930-01def4d6-160d-4da0-b076-76c33edc73d4",
+    "internal_metadata": null,
+    "items": [
+      {
+        "id": "",
+        "category_id": "",
+        "currency_id": "ARS",
+        "description": "",
+        "title": "Servicio simple",
+        "quantity": 1,
+        "unit_price": 1500
+      }
+    ],
+    "marketplace": "NONE",
+    "marketplace_fee": 0,
+    "metadata": {},
+    "notification_url": null,
+    "operation_type": "regular_payment",
+    "payer": {
+      "phone": {
+        "area_code": "",
+        "number": ""
+      },
+      "address": {
+        "zip_code": "",
+        "street_name": "",
+        "street_number": null
+      },
+      "email": "test_user@example.com",
+      "identification": {
+        "number": "",
+        "type": ""
+      },
+      "name": "Cliente de prueba",
+      "surname": "Apellido",
+      "date_created": null,
+      "last_purchase": null
+    },
+    "payment_methods": {
+      "default_card_id": null,
+      "default_payment_method_id": null,
+      "excluded_payment_methods": [
+        {
+          "id": ""
+        }
+      ],
+      "excluded_payment_types": [
+        {
+          "id": ""
+        }
+      ],
+      "installments": null,
+      "default_installments": null
+    },
+    "processing_modes": null,
+    "product_id": null,
+    "preference_expired": false,
+    "redirect_urls": {
+      "failure": "",
+      "pending": "",
+      "success": ""
+    },
+    "sandbox_init_point": "https://sandbox.mercadopago.com.ar/checkout/v1/redirect?pref_id=3166394930-01def4d6-160d-4da0-b076-76c33edc73d4",
+    "site_id": "MLA",
+    "shipments": {
+      "default_shipping_method": null,
+      "receiver_address": {
+        "zip_code": "",
+        "street_name": "",
+        "street_number": null,
+        "floor": "",
+        "apartment": "",
+        "city_name": null,
+        "state_name": null,
+        "country_name": null,
+        "neighborhood": null
+      }
+    },
+    "total_amount": null,
+    "last_updated": null,
+    "financing_group": "",
+    "api_response": {
+      "status": 201,
+      "headers": {
+        "date": [
+          "Fri, 30 Jan 2026 23:47:31 GMT"
+        ],
+        "content-type": [
+          "application/json; charset=utf-8"
+        ],
+        "content-length": [
+          "804"
+        ],
+        "connection": [
+          "keep-alive"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-content-type-options": [
+          "nosniff"
+        ],
+        "x-request-id": [
+          "ee44f9ea-1f6c-48bd-8ad8-2f2ae1253562"
+        ],
+        "x-xss-protection": [
+          "1; mode=block"
+        ],
+        "strict-transport-security": [
+          "max-age=16070400; includeSubDomains; preload, max-age=31536000; includeSubDomains"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "access-control-allow-headers": [
+          "Content-Type"
+        ],
+        "access-control-allow-methods": [
+          "PUT, GET, POST, DELETE, OPTIONS"
+        ],
+        "access-control-max-age": [
+          "86400"
+        ],
+        "timing-allow-origin": [
+          "*"
+        ]
+      }
+    }
+  }
+}

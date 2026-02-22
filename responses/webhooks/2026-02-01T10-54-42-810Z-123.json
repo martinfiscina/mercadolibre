@@ -1,0 +1,29 @@
+{
+  "received_at": "2026-02-01T10:54:42.809Z",
+  "headers": {
+    "host": "127.0.0.1:43266",
+    "accept-encoding": "gzip, deflate",
+    "content-type": "application/json",
+    "content-length": "38",
+    "connection": "close"
+  },
+  "query": {},
+  "body": {
+    "type": "payment",
+    "data": {
+      "id": "123"
+    }
+  },
+  "fetched": {
+    "id": "123",
+    "preference_id": "TEST-PREF-123",
+    "status": "approved",
+    "transaction_amount": 1000,
+    "payer": {
+      "email": "test@example.com"
+    },
+    "payment_method": {
+      "type": "credit_card"
+    }
+  }
+}
